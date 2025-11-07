@@ -1,0 +1,22 @@
+
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* 🔹 Global background style */
+body {
+  @apply bg-gradient-to-b from-gray-900 via-gray-950 to-black text-white;
+}
+
+/* Optional: smooth transition between light/dark (if ever toggled) */
+* {
+  @apply transition-colors duration-500;
+}
+
+/*
+
+
+
+https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz3k-ArLNlmSsBqLRGptNgjEwGvZ6zworXCx2jUfD4Hp0kcFJDdmBshH1D7PjAb7o33OrMhf1E0TYXRrTTIUXjJ2aXvXRlrbGqfzWgoufIlgpmMXKxfRISM23d25DW5Ax-UMV4c2w=s1360-w1360-h1020-rw
