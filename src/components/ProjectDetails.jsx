@@ -1,19 +1,3 @@
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* eslint-disable no-unused-vars */
 
 import React from "react";
@@ -27,9 +11,11 @@ const projects = [
     id: 1,
     name: "Mardasa Website",
     image: "/pofile.jng",
-    video: "https://www.youtube.com/embed/BImEwLjQ9WY?autoplay=1&mute=1&loop=1&playlist=BImEwLjQ9WY&controls=0&showinfo=0&modestbranding=1 ",
+    video:
+      "https://www.youtube.com/embed/BImEwLjQ9WY?autoplay=1&mute=1&loop=1&playlist=BImEwLjQ9WY&controls=0&showinfo=0&modestbranding=1 ",
     techStack: ["React", "Tailwind CSS", "Framer Motion"],
-    description: "My personal portfolio website to showcase skills and projects.",
+    description:
+      "My personal portfolio website to showcase skills and projects.",
     liveLink: "https://madrasa-two.vercel.app/",
     githubLink: "https://github.com/ibrahimkhalil2002/madrasa",
     challenges: "Making it fully responsive and Dark/Light mode toggle.",
@@ -42,7 +28,7 @@ const projects = [
     techStack: ["React", "Node.js", "Express.js", "MongoDB"],
     description:
       "Online shopping platform with cart, product filter, and user auth.",
-    liveLink: "https://yourecommerce.com",
+    liveLink: "https://dev-musmuq.pantheonsite.io/",
     githubLink: "https://github.com/yourusername/ecommerce",
     challenges: "Payment integration and state management.",
     improvements: "Add admin panel for product management.",
@@ -54,7 +40,7 @@ const projects = [
     techStack: ["react", "Tailwind CSS", "javascipt"],
     description:
       "A online website with CMS integration and SEO optimized pages.",
-    liveLink: "https://library-mauve-beta.vercel.app/",
+    liveLink: "https://dev-shoping11.pantheonsite.io//",
     githubLink: "https://github.com/ibrahimkhalil2002/library",
     challenges: "code integration and responsive design.",
     improvements: "Add commenting and rating system.",
